@@ -2,7 +2,7 @@
 
 ## Personal Introduction
 - **Name:** Yohanna Ariadna Nevado Bermejo  
-- **Age:** [Your Age]  
+- **Age:** 24 
 - **Education:**  
   - SMR at IES Gerena with a 7.1 average  
   - ASIR at IES Triana with a 7.38 average
@@ -12,7 +12,7 @@
 - **LinkedIn:** [www.linkedin.com/in/yohanna-ariadna-nevado-bermejo-092531382](https://www.linkedin.com/in/yohanna-ariadna-nevado-bermejo-092531382)
 
 ## Technical Skills
-- **Operating Systems:** Linux variants, Windows  
+- **Operating Systems:** Linux variants, Windows variants
 - **Networking**  
 - **Databases:** Oracle, MySQL, MariaDB  
 - **Programming Languages:** HTML, CSS, JavaScript, PHP, XML, Python, YAML  
@@ -37,7 +37,7 @@
 
 ### Team Presentations
 - **Topic:** RSA Encryption
-
+  
 ## Experience
 - **Internships:**  
   - **Gerectrón** for SMR  
@@ -50,7 +50,6 @@
 
 ## Languages
 - **English:** C2 (written), B2 (spoken)  
-- **Basic Knowledge:** Japanese, German, Russian
 
 ## Career Goals
 - Focused on ASIR and Cybersecurity positions with a competitive salary in the Sevilla area or remote work opportunities.
