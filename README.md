@@ -10,6 +10,7 @@
 ## Contact Information
 - **Email:** [yohannanevado@gmail.com](mailto:yohannanevado@gmail.com)  
 - **LinkedIn:** [www.linkedin.com/in/yohanna-ariadna-nevado-bermejo-092531382](https://www.linkedin.com/in/yohanna-ariadna-nevado-bermejo-092531382)
+- **Phone:** 621387701
 
 ## Technical Skills
 - **Operating Systems:** Linux variants, Windows variants
